@@ -162,7 +162,7 @@ export const AddCursoModal: React.FC<AddCursoModalProps> = ({
             <h3 className="text-[11px] font-black uppercase tracking-[0.25em] text-gray-400">Información General</h3>
           </div>
           
-          <InputComponent label="Nombre del Curso" value={nombre} onChange={(e) => setNombre(e.target.value)} placeholder="Ej: Especialista en Power BI" />
+          <InputComponent label="Nombre del Curso" value={nombre} onChange={(e) => setNombre(e.target.value)} placeholder="Ej: Operador de Retroexcavadora" />
           
           <SearchableSelect 
             label="Docente Asignado"
@@ -237,7 +237,7 @@ export const AddCursoModal: React.FC<AddCursoModalProps> = ({
             maxLength={1000} 
             value={loQueAprenderas} 
             onChange={(e) => setLoQueAprenderas(e.target.value)} 
-            placeholder="Ej: Dominar Power BI desde cero, Crear dashboards interactivos, Automatizar reportes" 
+            placeholder="Ej: Operar con seguridad, Realizar mantenimiento básico, Aplicar normas de la industria" 
             className="h-28"
           />
 
@@ -246,7 +246,7 @@ export const AddCursoModal: React.FC<AddCursoModalProps> = ({
             maxLength={1000} 
             value={requisitos} 
             onChange={(e) => setRequisitos(e.target.value)} 
-            placeholder="Ej: Conocimientos básicos de Excel, Computadora con Windows 10 u 11" 
+            placeholder="Ej: Mayor de 18 años, Licencia de conducir vigente" 
             className="h-28"
           />
         </div>

@@ -145,7 +145,7 @@ const LineasCursos: React.FC = () => {
             transition={{ delay: 0.1 }}
             className="text-slate-400 max-w-2xl mx-auto text-lg font-light leading-relaxed"
           >
-            Especializaciones diseñadas para impulsar tu carrera profesional en las áreas más demanandadas de la tecnología.
+            Especializaciones diseñadas para formarte como operador certificado en los equipos más demandados del sector construcción y minería.
           </motion.p>
         </div>
 

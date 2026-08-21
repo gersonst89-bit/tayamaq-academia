@@ -96,7 +96,7 @@ export const AddLineaAcademicaModal: React.FC<AddLineaAcademicaModalProps> = ({
               label="Nombre de la Línea"
               value={nombre}
               onChange={(e) => setNombre(e.target.value)}
-              placeholder="Ej: Análisis de Datos y BI"
+              placeholder="Ej: Maquinaria Pesada"
             />
  
             <TextareaComponent

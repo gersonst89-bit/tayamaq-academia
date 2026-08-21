@@ -172,7 +172,7 @@ export const AddMaterialModal: React.FC<AddMaterialModalProps> = ({
             label="Título Descriptivo"
             value={nombre}
             onChange={(e) => setNombre(e.target.value)}
-            placeholder="Ej: Guía de Cálculo Diferencial v1.2"
+            placeholder="Ej: Manual del Operador v1.2"
           />
 
           <div>

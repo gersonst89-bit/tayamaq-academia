@@ -152,7 +152,7 @@ export default function CursosDestacadosHome() {
             Nuestros Cursos Más Populares
           </h2>
           <p className="text-base text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            Descubre los programas y cursos de especialización con mayor demanda tecnológica, diseñados para impulsar tu perfil profesional hacia el siguiente nivel.
+            Descubre los cursos de operación de maquinaria pesada con mayor demanda del sector, diseñados para impulsar tu perfil profesional hacia el siguiente nivel.
           </p>
         </div>
 

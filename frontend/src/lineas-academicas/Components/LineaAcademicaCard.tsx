@@ -17,32 +17,9 @@ type Props = {
   lineaNombre?: string;
 };
 
-const getAccent = (nombre: string) => {
-  const n = (nombre || "").toLowerCase();
-  if (n.includes("ia") || n.includes("inteligencia")) return {
-    hoverBorder: "hover:border-purple-500/40",
-    hoverShadow: "hover:shadow-[0_20px_50px_-15px_rgba(168,85,247,0.25)]",
-    badge: "bg-purple-500/20 border-purple-500/30 text-purple-300",
-    titleHover: "group-hover:text-purple-400",
-    bookIcon: "text-purple-400",
-    arrowHover: "group-hover:bg-purple-500",
-  };
-  if (n.includes("teacher") || n.includes("docente") || n.includes("educa")) return {
-    hoverBorder: "hover:border-emerald-500/40",
-    hoverShadow: "hover:shadow-[0_20px_50px_-15px_rgba(16,185,129,0.25)]",
-    badge: "bg-emerald-500/20 border-emerald-500/30 text-emerald-300",
-    titleHover: "group-hover:text-emerald-400",
-    bookIcon: "text-emerald-400",
-    arrowHover: "group-hover:bg-emerald-500",
-  };
-  if (n.includes("business") || n.includes("negocio") || n.includes("empresa")) return {
-    hoverBorder: "hover:border-amber-500/40",
-    hoverShadow: "hover:shadow-[0_20px_50px_-15px_rgba(245,158,11,0.25)]",
-    badge: "bg-amber-500/20 border-amber-500/30 text-amber-300",
-    titleHover: "group-hover:text-amber-400",
-    bookIcon: "text-amber-400",
-    arrowHover: "group-hover:bg-amber-500",
-  };
+// NOTA: se quitó la detección por palabras clave de MIS_ACADEMY (generaba
+// falsos positivos, ej. "Maquinaria" contiene "ia"). Estilo único genérico.
+const getAccent = (_nombre: string) => {
   return {
     hoverBorder: "hover:border-sky-500/40",
     hoverShadow: "hover:shadow-[0_20px_50px_-15px_rgba(14,165,233,0.25)]",

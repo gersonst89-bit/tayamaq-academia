@@ -11,48 +11,50 @@ type Testimonio = {
   avatarUrl?: string;
 };
 
+// NOTA: testimonios de ejemplo (placeholder). Reemplazar por testimonios
+// reales de egresados de TAYAMAQ antes de producción.
 const baseOpiniones: Testimonio[] = [
   {
     id: 1,
     opinion:
       "Próximamente encontrarás aquí testimonios reales de nuestros estudiantes compartiendo sus experiencias de aprendizaje y crecimiento profesional.",
-    nombre: "Estudiante MIS",
-    carrera: "Ingeniería de Sistemas",
+    nombre: "Estudiante TAYAMAQ",
+    carrera: "Operador de Retroexcavadora",
   },
   {
     id: 2,
     opinion:
-      "Gracias a los proyectos prácticos pude conseguir mi primera pasantía como desarrollador.",
+      "Gracias a las prácticas con equipo real conseguí mi primer contrato operando cargador frontal en una obra.",
     nombre: "Carlos R.",
-    carrera: "Computación e Informática",
+    carrera: "Cargador Frontal",
   },
   {
     id: 3,
     opinion:
-      "El contenido es claro y actualizado. Me ayudó a ordenar mis conocimientos y avanzar más rápido.",
+      "El curso es claro y muy práctico. Me ayudó a certificarme y sentirme seguro operando en campo.",
     nombre: "María A.",
-    carrera: "Software Engineering",
+    carrera: "Montacargas",
   },
   {
     id: 4,
     opinion:
-      "Las rutas de aprendizaje me dieron una guía concreta para especializarme.",
+      "Los instructores explican muy bien la parte de seguridad, algo clave en este trabajo.",
     nombre: "Luis F.",
-    carrera: "Ing. de Sistemas",
+    carrera: "Retroexcavadora",
   },
   {
     id: 5,
     opinion:
-      "Los instructores responden dudas y comparten buenas prácticas de la industria.",
+      "Aprendí a operar con confianza gracias a las horas de práctica real en campo.",
     nombre: "Sofía P.",
-    carrera: "Data Science",
+    carrera: "Excavadora Hidráulica",
   },
   {
     id: 6,
     opinion:
-      "Las clases son muy dinámicas y con retos reales. 100% recomendado.",
+      "Las clases son muy dinámicas y con equipos reales. 100% recomendado.",
     nombre: "Diego M.",
-    carrera: "Desarrollo Web",
+    carrera: "Motoniveladora",
   },
 ];
 

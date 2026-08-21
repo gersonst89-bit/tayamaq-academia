@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { FaFacebook, FaInstagram, FaLinkedin, FaYoutube } from "react-icons/fa";
+import { FaFacebook } from "react-icons/fa";
 import { apiClient } from "../services/apiClient";
 import { Link } from "react-router-dom";
 import { Mail, ArrowUpRight, Sparkles } from "lucide-react";
@@ -29,11 +29,10 @@ const Footer: React.FC = () => {
     fetchLineas();
   }, []);
 
+  // TODO: agregar Instagram/LinkedIn/YouTube reales de TAYAMAQ si existen.
+  // Facebook es el real, confirmado en el sitio original de TAYAMAQ.
   const socialLinks = [
-    { name: "Facebook", href: "https://web.facebook.com/mattinnovasolution", icon: FaFacebook },
-    { name: "Instagram", href: "https://www.instagram.com/mattinnovasolution/", icon: FaInstagram },
-    { name: "LinkedIn", href: "https://www.linkedin.com/company/mattinnovasolution/", icon: FaLinkedin },
-    { name: "YouTube", href: "https://www.youtube.com/@mattinnovasolution", icon: FaYoutube },
+    { name: "Facebook", href: "https://www.facebook.com/AcademiaTAYAMAQ", icon: FaFacebook },
   ];
 
   const slugify = (s: string) =>
@@ -61,20 +60,12 @@ const Footer: React.FC = () => {
           <div className="lg:col-span-4">
             <Link to="/" className="inline-block mb-6 group">
               <h3 className="text-3xl md:text-4xl font-black text-white tracking-tight">
-                MIS <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-400 drop-shadow-[0_0_20px_rgba(14,165,233,0.3)]">ACADEMY</span>
+                TAYAMAQ <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-400 drop-shadow-[0_0_20px_rgba(14,165,233,0.3)]">ACADEMY</span>
               </h3>
             </Link>
             <p className="font-cuerpo text-slate-300 leading-relaxed mb-8 text-sm md:text-base max-w-sm">
-              Plataforma educativa de{" "}
-              <a
-                href="https://www.mattinnovasolution.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-white hover:text-sky-400 transition-colors underline decoration-sky-500/30 underline-offset-4 font-bold"
-              >
-                MATT INNOVA SOLUTION
-              </a>
-              , diseñada para personas que desean aprender y especializarse en áreas tecnológicas.
+              Academia de capacitación en operación de maquinaria pesada, diseñada
+              para personas que desean certificarse como operadores profesionales.
             </p>
 
             <div className="flex gap-3">
@@ -177,7 +168,7 @@ const Footer: React.FC = () => {
               ¿Tienes dudas sobre nuestras rutas académicas? Escríbenos directamente.
             </p>
             <a
-              href="mailto:mattinnovasolution@hotmail.com"
+              href="mailto:informes@tayamaq.edu.pe"
               className="inline-flex items-center justify-center gap-2 py-3 px-6 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white text-xs font-bold tracking-wider uppercase transition-all hover:scale-105 hover:shadow-lg hover:shadow-sky-500/20 active:scale-95"
             >
               <Mail size={14} />
@@ -189,30 +180,20 @@ const Footer: React.FC = () => {
         {/* Parte inferior */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-3">
-            <a
-              href="https://www.mattinnovasolution.com/"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/"
               className="w-8 h-8 bg-white/5 rounded-lg flex items-center justify-center hover:bg-white/10 transition-colors"
             >
-              <img src="/logomatt.png" alt="Logo" className="h-5 opacity-50 hover:opacity-100 transition-opacity" />
-            </a>
+              <img src="/logomatt.png" alt="TAYAMAQ Academy" className="h-5 opacity-50 hover:opacity-100 transition-opacity" />
+            </Link>
             <span className="font-cuerpo text-slate-500 text-[10px] font-black tracking-[0.1em]">
-              © 2025 TAYAMAQ ACADEMY —{" "}
-              <a
-                href="https://www.mattinnovasolution.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-sky-400 transition-colors"
-              >
-                MATT INNOVA SOLUTION.
-              </a>
+              © 2026 TAYAMAQ ACADEMY. Todos los derechos reservados.
             </span>
           </div>
 
           <div className="flex items-center gap-4">
             <span className="text-[10px] text-slate-600 font-black tracking-widest uppercase">
-              Building the Digital Era
+              Formando Operadores Certificados
             </span>
             <div className="w-2 h-2 rounded-full bg-sky-500 animate-pulse" />
           </div>

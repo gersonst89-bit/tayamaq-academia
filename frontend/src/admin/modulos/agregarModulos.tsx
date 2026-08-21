@@ -179,7 +179,7 @@ export const AddModuloModal: React.FC<Props> = ({ isOpen, onClose, onSave }) => 
               label="Título del Módulo"
               value={titulo}
               onChange={(e) => setTitulo(e.target.value)}
-              placeholder="Ej: Fundamentos de Arquitectura Cloud"
+              placeholder="Ej: Fundamentos de Operación Segura"
             />
             {errorTitulo && <p className="text-[9px] font-bold text-rose-500 uppercase tracking-widest mt-1 ml-1 animate-pulse">{errorTitulo}</p>}
           </div>

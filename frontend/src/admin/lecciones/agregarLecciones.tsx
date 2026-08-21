@@ -330,7 +330,7 @@ export const AddLeccionModal = ({
            <InputComponent
              label="Título de la Lección"
              value={titulo}
-             placeholder="Ej: Análisis de Arquitecturas"
+             placeholder="Ej: Inspección Previa al Uso"
              onChange={(e) => setTitulo(e.target.value)}
            />
 

@@ -17,7 +17,7 @@ const Metodologia: React.FC = () => {
       id: 1,
       title: 'Núcleo Teórico',
       description:
-        'Domina los fundamentos con contenido curado por expertos y optimizado para la retención cognitiva.',
+        'Domina los fundamentos de seguridad, mecánica y operación con contenido dictado por instructores certificados.',
       color: 'from-sky-400 to-blue-600',
       glow: 'shadow-sky-500/20',
       icon: <BookOpen className="w-8 h-8" />,
@@ -26,25 +26,25 @@ const Metodologia: React.FC = () => {
       id: 2,
       title: 'Inmersión Práctica',
       description:
-        'Aprende haciendo. Desarrolla proyectos reales con tecnologías de vanguardia y flujos de trabajo profesionales.',
+        'Aprende haciendo. Opera maquinaria real en campo bajo supervisión, siguiendo los estándares de seguridad de la industria.',
       color: 'from-purple-400 to-fuchsia-600',
       glow: 'shadow-fuchsia-500/20',
       icon: <Cpu className="w-8 h-8" />,
     },
     {
       id: 3,
-      title: 'Red de Expertos',
+      title: 'Instructores con Experiencia',
       description:
-        'No estás solo. Accede a mentorías personalizadas y colabora con una comunidad de alto rendimiento.',
+        'No estás solo. Aprende de instructores con experiencia real en obra y operación de equipos pesados.',
       color: 'from-emerald-400 to-teal-600',
       glow: 'shadow-emerald-500/20',
       icon: <Users className="w-8 h-8" />,
     },
     {
       id: 4,
-      title: 'Acreditación Global',
+      title: 'Acreditación Oficial',
       description:
-        'Obtén certificaciones con valor internacional que validan tu expertise ante las mejores empresas IT.',
+        'Obtén una certificación que valida tu experiencia operativa ante empresas de construcción, minería y transporte.',
       color: 'from-amber-400 to-orange-600',
       glow: 'shadow-orange-500/20',
       icon: <Award className="w-8 h-8" />,
@@ -94,8 +94,8 @@ const Metodologia: React.FC = () => {
             transition={{ delay: 0.2 }}
             className="text-slate-400 text-lg md:text-xl max-w-3xl mx-auto font-medium"
           >
-            Combinamos ingeniería educativa avanzada con práctica intensiva para acelerar tu
-            crecimiento profesional en tiempo récord.
+            Combinamos teoría, seguridad y práctica intensiva en campo para formar
+            operadores de maquinaria pesada listos para trabajar.
           </motion.p>
         </div>
 

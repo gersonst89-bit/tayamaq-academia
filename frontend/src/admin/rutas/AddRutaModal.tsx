@@ -111,7 +111,7 @@ export function AddRutaModal({ isOpen, onClose, onSave }: AddRutaModalProps) {
           </div>
  
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <InputComponent label="Nombre de la Ruta" name="nombre" value={formData.nombre} onChange={handleChange} placeholder="Ej: Especialista en Excel" />
+            <InputComponent label="Nombre de la Ruta" name="nombre" value={formData.nombre} onChange={handleChange} placeholder="Ej: Operador Certificado de Maquinaria Pesada" />
             
             <SearchableSelect 
               label="Línea Académica"

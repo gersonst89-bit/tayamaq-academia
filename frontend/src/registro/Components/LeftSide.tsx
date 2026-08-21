@@ -6,16 +6,16 @@ const LeftSide: React.FC = () => {
       <div className="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/circles.png')] bg-repeat"></div>
       <div className="relative z-10 text-center">
         <img
-          src="/logomatt.png" // coloca tu logo aquí
-          alt="MattInnova Logo"
+          src="/logomatt.png"
+          alt="TAYAMAQ Academy Logo"
           className="mx-auto w-40 mb-6"
         />
         <h1 className="text-3xl font-bold mb-4 leading-tight">
-          Aprende hoy, <br /> transforma tu mañana
+          Fórmate hoy, <br /> opera con confianza mañana
         </h1>
         <p className="text-gray-300 max-w-md mx-auto">
-          En MattInnova Solution ofrecemos cursos online prácticos y accesibles,
-          diseñados para impulsar tu desarrollo personal y profesional.
+          En TAYAMAQ Academy ofrecemos cursos prácticos de operación de
+          maquinaria pesada, diseñados para impulsar tu carrera profesional.
         </p>
       </div>
     </div>

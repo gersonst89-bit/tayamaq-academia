@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, GraduationCap, Brain, Briefcase, Code2 } from "lucide-react";
+import { ArrowRight, GraduationCap } from "lucide-react";
 import { motion } from "framer-motion";
 import { apiUrl } from "../config/api";
 import { apiClient } from "../services/apiClient";
@@ -25,57 +25,13 @@ interface LineaAcademica {
   slug?: string;
 }
 
-// Color accent por línea académica
-const getLineaAccent = (nombre: string) => {
-  const n = (nombre || "").toLowerCase();
-  if (n.includes("ia") || n.includes("inteligencia"))
-    return {
-      border: "hover:border-purple-500/50",
-      glow: "hover:shadow-[0_20px_60px_-15px_rgba(168,85,247,0.3)]",
-      badge: "bg-purple-500/10 border-purple-500/20 text-purple-400",
-      dot: "bg-purple-400",
-      arrow: "group-hover:bg-purple-500 group-hover:border-purple-400",
-      title: "group-hover:text-purple-400",
-      icon: <Brain size={14} />,
-      label: "MIS IA",
-      overlay: "bg-purple-500/20",
-    };
-  if (n.includes("teacher") || n.includes("docente") || n.includes("educa"))
-    return {
-      border: "hover:border-emerald-500/50",
-      glow: "hover:shadow-[0_20px_60px_-15px_rgba(16,185,129,0.3)]",
-      badge: "bg-emerald-500/10 border-emerald-500/20 text-emerald-400",
-      dot: "bg-emerald-400",
-      arrow: "group-hover:bg-emerald-500 group-hover:border-emerald-400",
-      title: "group-hover:text-emerald-400",
-      icon: <GraduationCap size={14} />,
-      label: "MIS TEACHER",
-      overlay: "bg-emerald-500/20",
-    };
-  if (n.includes("business") || n.includes("negocio") || n.includes("empresa"))
-    return {
-      border: "hover:border-amber-500/50",
-      glow: "hover:shadow-[0_20px_60px_-15px_rgba(245,158,11,0.3)]",
-      badge: "bg-amber-500/10 border-amber-500/20 text-amber-400",
-      dot: "bg-amber-400",
-      arrow: "group-hover:bg-amber-500 group-hover:border-amber-400",
-      title: "group-hover:text-amber-400",
-      icon: <Briefcase size={14} />,
-      label: "MIS BUSINESS",
-      overlay: "bg-amber-500/20",
-    };
-  if (n.includes("dev") || n.includes("desarrollo") || n.includes("program"))
-    return {
-      border: "hover:border-sky-500/50",
-      glow: "hover:shadow-[0_20px_60px_-15px_rgba(14,165,233,0.3)]",
-      badge: "bg-sky-500/10 border-sky-500/20 text-sky-400",
-      dot: "bg-sky-400",
-      arrow: "group-hover:bg-sky-500 group-hover:border-sky-400",
-      title: "group-hover:text-sky-400",
-      icon: <Code2 size={14} />,
-      label: "MIS DEV",
-      overlay: "bg-sky-500/20",
-    };
+// Color accent por línea académica.
+// NOTA: se quitó la detección por palabras clave de MIS_ACADEMY (ia/teacher/
+// business/dev) porque generaba falsos positivos con nombres de TAYAMAQ
+// (ej. "Maquinaria" contiene "ia" y activaba por error el badge "MIS IA").
+// Todas las líneas usan el mismo estilo genérico hasta definir uno propio
+// por línea académica real de TAYAMAQ si se desea.
+const getLineaAccent = (_nombre: string) => {
   return {
     border: "hover:border-sky-500/50",
     glow: "hover:shadow-[0_20px_60px_-15px_rgba(14,165,233,0.3)]",

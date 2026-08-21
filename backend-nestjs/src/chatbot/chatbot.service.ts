@@ -269,7 +269,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
     this.manager.addAnswer(
       'es',
       'info.plataforma',
-      'TAYAMAQ ACADEMY es una plataforma educativa 100% online, especializada en cursos y rutas de aprendizaje en tecnología, inteligencia artificial, negocios y educación. Ofrecemos contenido creado por expertos, con certificados válidos y acceso ilimitado. Nuestras 4 líneas: MIS TEACHER, MIS IA, MIS BUSINESS y MIS DEV están diseñadas para llevarte de cero a experto. ¿Sobre qué te gustaría saber más?',
+      'TAYAMAQ ACADEMY es una academia especializada en capacitación de operadores de maquinaria pesada: retroexcavadora, cargador frontal, montacargas y más. Ofrecemos formación práctica dictada por instructores certificados, con certificado oficial al finalizar cada curso. ¿Sobre qué te gustaría saber más?',
     );
 
     // 9. Personalidad / Identidad
@@ -305,7 +305,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
     this.manager.addAnswer(
       'es',
       'info.recomendar',
-      'Para elegir la ruta ideal, todo depende de tu objetivo profesional. Si te gusta la tecnología y programación, te recomendamos MIS DEV. Si te apasiona la inteligencia artificial, MIS IA. Si estás en educación, MIS TEACHER es perfecta. Y si quieres emprender o escalar un negocio, MIS BUSINESS es tu camino. ¿Cuál de estos ámbitos te atrae más?',
+      'Para elegir el curso ideal, todo depende del equipo con el que quieras especializarte. Si buscas trabajar en excavación, te recomendamos Retroexcavadora o Excavadora Hidráulica. Si prefieres carga y transporte, Cargador Frontal o Montacargas son una buena opción. Cuéntame en qué tipo de obra te gustaría trabajar y te oriento mejor.',
     );
 
     // 11. Agradecimientos y Emociones
@@ -412,7 +412,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
       if (lowerMsg === '1') {
         finalReply = MENU_PRINCIPAL;
       } else if (lowerMsg === '2') {
-        finalReply = `🌟 *Sobre TAYAMAQ ACADEMY*\n\nSomos una plataforma educativa 100% online especializada en tecnología, IA y negocios. Nuestra misión es democratizar el conocimiento de alta calidad para profesionales de toda Latinoamérica.\n\nContamos con 4 líneas principales: MIS TEACHER, MIS IA, MIS BUSINESS y MIS DEV. ¡Estamos aquí para impulsar tu carrera! 🚀`;
+        finalReply = `🌟 *Sobre TAYAMAQ ACADEMY*\n\nSomos una academia especializada en la capacitación de operadores de maquinaria pesada. Nuestra misión es formar profesionales certificados y competitivos para el sector construcción, minería y transporte.\n\n¡Estamos aquí para impulsar tu carrera! 🚀`;
       } else if (lowerMsg === '3') {
         const lineas = await this.lineaRepo.find();
         const lineList = lineas.map((l) => `🔹 *${l.nombre}*`).join('\n');

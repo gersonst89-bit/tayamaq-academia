@@ -69,10 +69,10 @@ export default function Preloader({ onFinish }: PreloaderProps) {
     )
     .call(() => {
       // Aplicamos scramble línea por línea con ligero retraso
-      scrambleText(line1Ref.current, 'MATT');
-      setTimeout(() => scrambleText(line2Ref.current, 'INNOVA'), 150);
-      setTimeout(() => scrambleText(line3Ref.current, 'SOLUTION'), 300);
-      setTimeout(() => scrambleText(line4Ref.current, 'SOLUCIONES TI QUE TRANSFORMAN'), 450);
+      scrambleText(line1Ref.current, 'ACADEMIA');
+      setTimeout(() => scrambleText(line2Ref.current, 'TAYAMAQ'), 150);
+      setTimeout(() => scrambleText(line3Ref.current, 'MAQUINARIA PESADA'), 300);
+      setTimeout(() => scrambleText(line4Ref.current, 'FORMANDO OPERADORES CERTIFICADOS'), 450);
     }, [], '+=0.1')
 
     // 2. Aparece el indicador de carga (puntos)

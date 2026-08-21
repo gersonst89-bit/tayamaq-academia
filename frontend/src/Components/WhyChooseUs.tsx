@@ -7,8 +7,8 @@ import { motion, useInView } from 'framer-motion';
 // --- Datos ---
 const statsData = [
   {
-    target: 4,
-    label: 'Líneas especializadas',
+    target: 8,
+    label: 'Cursos especializados',
     suffix: '',
     icon: FiActivity,
     color: 'text-green-400',
@@ -20,22 +20,22 @@ const statsData = [
     icon: FiCheckCircle,
     color: 'text-sky-400',
   },
-  { target: 24, label: 'Acceso ilimitado', suffix: '/7', icon: FiClock, color: 'text-amber-400' },
+  { target: 100, label: 'Certificación oficial', suffix: '%', icon: FiClock, color: 'text-amber-400' },
 ];
 
 const cardsData = [
   {
     icon: MdLibraryBooks,
     title: 'Metodología Práctica',
-    desc: 'Aprende con proyectos reales diseñados para que adquieras experiencia práctica. Domina las habilidades clave y crea un portafolio atractivo.',
+    desc: 'Aprende operando maquinaria real en campo, bajo la supervisión de instructores certificados. Domina las técnicas clave para operar con seguridad y eficiencia.',
     color: 'border-green-500/40 hover:border-green-500',
     glow: 'bg-green-500/10',
     gradient: 'from-green-500/20 to-transparent',
   },
   {
     icon: FaLaptopCode,
-    title: 'Tecnología de Vanguardia',
-    desc: 'Acceso a las herramientas más actuales y formación de expertos. Te ayudamos a estar al día con las tendencias del mercado digital.',
+    title: 'Equipos de Última Generación',
+    desc: 'Practica con retroexcavadoras, cargadores frontales, montacargas y más equipos actualizados, siguiendo los estándares de seguridad del sector.',
     color: 'border-sky-500/40 hover:border-sky-500',
     glow: 'bg-sky-500/10',
     gradient: 'from-sky-500/20 to-transparent',

@@ -394,7 +394,7 @@ export const EditLeccionModal: React.FC<EditLeccionModalProps> = ({
              <InputComponent
                label="Título de la Lección"
                value={titulo}
-               placeholder="Ej: Introducción a React"
+               placeholder="Ej: Controles del Panel de Mando"
                onChange={(e) => setTitulo(e.target.value)}
              />
 

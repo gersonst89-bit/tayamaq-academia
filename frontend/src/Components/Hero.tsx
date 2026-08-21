@@ -41,7 +41,7 @@ function Hero() {
         >
           <div className="w-2 h-2 bg-sky-500 rounded-full animate-ping" />
           <span className="text-[10px] font-bold tracking-[0.3em] uppercase text-sky-400">
-            Líderes en Educación IT
+            Líderes en Capacitación de Maquinaria Pesada
           </span>
         </motion.div>
 
@@ -65,7 +65,7 @@ function Hero() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="text-sky-300 text-sm md:text-xl font-black mb-4 ml-[0.8em] tracking-[0.8em] drop-shadow-[0_0_20px_rgba(125,211,252,0.3)]"
             >
-              MIS
+              TAYAMAQ
             </motion.span>
 
             <h1 className="text-[clamp(3.5rem,16vw,10rem)] font-black tracking-tighter leading-[0.85]">
@@ -91,14 +91,14 @@ function Hero() {
           className="max-w-3xl mx-auto space-y-6"
         >
           <p className="text-2xl md:text-5xl font-light text-slate-100 leading-[1.1] tracking-tight">
-            Transforma tu futuro con <br />
+            Opera maquinaria pesada con <br />
             <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-white to-sky-200">
-              tecnología de vanguardia
+              confianza y certificación real
             </span>
           </p>
           <p className="text-base md:text-lg text-slate-300 max-w-xl mx-auto leading-relaxed">
-            Especialízate en IA, Desarrollo y Negocios con rutas de aprendizaje 
-            diseñadas para liderar la nueva era digital.
+            Fórmate en retroexcavadora, cargador frontal, montacargas y más,
+            con cursos prácticos dictados por instructores certificados.
           </p>
         </motion.div>
 

@@ -80,7 +80,7 @@ export default function ConsultarCertificado() {
       return 'Escribe tu nombre y apellidos completos...';
     }
     if (tipo === 'dni') return 'DNI del estudiante...';
-    return 'Código del certificado (ej: CERT-XXXX o MIS-XXXX)...';
+    return 'Código del certificado (ej: 220735-2026-00150)...';
   }, [tipo]);
 
   /* =======================

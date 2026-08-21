@@ -157,12 +157,12 @@ export default function Chatbot() {
                 </div>
                 <div>
                   <h3 className="font-black text-white tracking-tight uppercase italic text-xs sm:text-sm">
-                    Asistente <span className="text-sky-400">MIS</span>
+                    Asistente <span className="text-sky-400">TAYAMAQ</span>
                   </h3>
                   <div className="flex items-center gap-1.5">
                     <Sparkles size={8} className="text-sky-400 sm:w-[10px] sm:h-[10px]" />
                     <p className="text-[8px] sm:text-[9px] font-black uppercase tracking-[0.2em] text-slate-400">
-                      Powered by MIS AI
+                      Powered by TAYAMAQ AI
                     </p>
                   </div>
                 </div>

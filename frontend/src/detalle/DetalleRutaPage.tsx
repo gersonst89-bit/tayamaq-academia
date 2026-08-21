@@ -596,7 +596,7 @@ const DetalleRutaPage: React.FC = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
                 {[
-                  { t: "Oficial", d: "Acreditado por MIS" },
+                  { t: "Oficial", d: "Acreditado por TAYAMAQ" },
                   { t: "Global", d: "Válido internacional" },
                   { t: "Único", d: "Código QR seguro" },
                 ].map((item, i) => (

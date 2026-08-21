@@ -91,9 +91,9 @@ export function AddCertificadoModal({ isOpen, onClose, onSave, usuarios }: Props
   const handleSubmit = async () => {
     setError(null);
 
-    if (!/^MIS-[A-Z0-9]{12}$/.test(codigo)) {
+    if (!/^[A-Z0-9-]{6,50}$/.test(codigo)) {
       return setError(
-        "El código debe comenzar con 'MIS-' y tener exactamente 12 caracteres (letras o números).",
+        'El código debe tener entre 6 y 50 caracteres (letras, números o guiones).',
       );
     }
 
@@ -203,16 +203,10 @@ export function AddCertificadoModal({ isOpen, onClose, onSave, usuarios }: Props
             label="Código de Certificado"
             value={codigo}
             onChange={(e) => {
-              let v = e.target.value.toUpperCase();
-              if (!v.startsWith('MIS-')) {
-                v = 'MIS-' + v.replace(/^MIS-?/i, '');
-              }
-              const prefix = 'MIS-';
-              const rest = v.substring(prefix.length).replace(/[^A-Z0-9]/g, '');
-              v = prefix + rest;
-              setCodigo(v.slice(0, 16));
+              const v = e.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, '');
+              setCodigo(v.slice(0, 50));
             }}
-            placeholder="Ej: MIS-ABC123XYZ789"
+            placeholder="Ej: 220735-2026-00150"
           />
           <InputComponent
             label="Fecha de Emisión"

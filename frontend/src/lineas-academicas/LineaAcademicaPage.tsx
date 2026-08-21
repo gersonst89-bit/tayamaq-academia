@@ -220,11 +220,11 @@ function LineaAcademicaPage() {
                 animate={{ opacity: 0.5, x: 0 }}
                 className="absolute -top-8 left-0 text-sky-500 font-bold tracking-[1em] text-sm hidden lg:block"
               >
-                MIS
+                TAYAMAQ
               </motion.div>
               <h1 className="text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter leading-[1.0] mb-8 hero-glow">
                 <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-sky-500">
-                  {lineaData.nombre.replace("MIS ", "")}
+                  {lineaData.nombre}
                 </span>
               </h1>
             </div>
@@ -368,7 +368,7 @@ function LineaAcademicaPage() {
           >
             Empieza tu ruta en{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-300 to-indigo-400">
-              {lineaData.nombre.replace("MIS ", "")}
+              {lineaData.nombre}
             </span>
           </motion.h2>
           <motion.p

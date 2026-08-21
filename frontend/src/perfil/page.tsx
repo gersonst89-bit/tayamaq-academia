@@ -210,7 +210,7 @@ export default function PerfilPage() {
               {usuario.estado === "Activo" ? "Cuenta Verificada" : "Cuenta Inactiva"}
             </div>
             <div className="bg-sky-500/10 text-sky-400 border border-sky-500/20 px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider">
-              {usuario.id_rol === 1 ? "Super Administrador" : usuario.id_rol === 2 ? "Instructor MIS" : "Estudiante VIP"}
+              {usuario.id_rol === 1 ? "Super Administrador" : usuario.id_rol === 2 ? "Instructor TAYAMAQ" : "Estudiante VIP"}
             </div>
           </div>
         </header>

@@ -177,7 +177,7 @@ export default function AdminLayout() {
         </div>
         <div className="flex flex-col items-center gap-2">
           <h2 className="text-white font-black tracking-[0.2em] uppercase text-sm italic">
-            MIS <span className="text-sky-500">Academy</span>
+            TAYAMAQ <span className="text-sky-500">Academy</span>
           </h2>
           <p className="text-sky-400/60 text-[9px] font-bold uppercase tracking-[0.3em]">
             Cargando Entorno Seguro
@@ -311,7 +311,7 @@ export default function AdminLayout() {
                     </div>
                     <div className="flex flex-col">
                       <span className="font-black text-sm leading-tight tracking-tight text-white uppercase italic text-[11px] whitespace-nowrap">
-                        MIS <span className="text-sky-500">Academy</span>
+                        TAYAMAQ <span className="text-sky-500">Academy</span>
                       </span>
                       <span className="text-[7px] uppercase tracking-[0.4em] text-white/30 font-black">
                         Admin Panel
