@@ -1,4 +1,11 @@
-import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from 'typeorm';
+import {
+  Entity,
+  PrimaryGeneratedColumn,
+  Column,
+  OneToMany,
+  BeforeInsert,
+  BeforeUpdate,
+} from 'typeorm';
 import { RutaAcademica } from './ruta-academica.entity';
 
 @Entity('lineas_academicas')
@@ -29,4 +36,19 @@ export class LineaAcademica {
 
   @OneToMany(() => RutaAcademica, (ruta) => ruta.lineaAcademica)
   rutas_academicas!: RutaAcademica[];
+
+  @BeforeInsert()
+  @BeforeUpdate()
+  generateSlug() {
+    if (this.nombre && (!this.slug || this.slug.trim() === '')) {
+      this.slug = this.nombre
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9 -]/g, '')
+        .replace(/\s+/g, '-')
+        .replace(/-+/g, '-')
+        .replace(/^-+|-+$/g, '');
+    }
+  }
 }

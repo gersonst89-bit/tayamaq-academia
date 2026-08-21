@@ -192,8 +192,8 @@ export function Cursos() {
       const data = response.data;
       console.log("Respuesta del backend:", data);
 
-      if (data.curso) {
-        setCursos((prev) => [data.curso, ...prev]);
+      if (data && data.id_curso) {
+        setCursos((prev) => [data, ...prev]);
         return true;
       }
 

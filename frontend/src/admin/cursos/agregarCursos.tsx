@@ -35,7 +35,7 @@ export const AddCursoModal: React.FC<AddCursoModalProps> = ({
   const [duracion, setDuracion] = useState("");
   const [precio, setPrecio] = useState("");
   const [nivel, setNivel] = useState("Principiante");
-  const [estado, setEstado] = useState<"Publicado" | "Activo" | "Inactivo" | "Archivado">("Archivado");
+  const [estado, setEstado] = useState<"Publicado" | "Activo" | "Inactivo" | "Archivado">("Publicado");
   const [destacado, setDestacado] = useState(false);
 
   const [rutas, setRutas] = useState<RutaAcademica[]>([]);
