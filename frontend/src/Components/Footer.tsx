@@ -198,7 +198,7 @@ const Footer: React.FC = () => {
               <img src="/logomatt.png" alt="Logo" className="h-5 opacity-50 hover:opacity-100 transition-opacity" />
             </a>
             <span className="font-cuerpo text-slate-500 text-[10px] font-black tracking-[0.1em]">
-              © 2025 MIS ACADEMY —{" "}
+              © 2025 TAYAMAQ ACADEMY —{" "}
               <a
                 href="https://www.mattinnovasolution.com/"
                 target="_blank"

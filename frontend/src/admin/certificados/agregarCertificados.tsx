@@ -160,7 +160,7 @@ export function AddCertificadoModal({ isOpen, onClose, onSave, usuarios }: Props
       footer={
         <>
           <div className="flex items-center gap-2 text-slate-400 font-extrabold text-[10px] uppercase tracking-widest bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-100/50 w-full md:w-auto justify-center md:justify-start md:mr-auto">
-            Registro Oficial MIS Academy
+            Registro Oficial TAYAMAQ Academy
           </div>
           <button
             onClick={handleSubmit}

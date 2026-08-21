@@ -160,7 +160,7 @@ function Header() {
               >
                 <img
                   src="/logomatt.png"
-                  alt="MIS ACADEMY"
+                  alt="TAYAMAQ ACADEMY"
                   className="h-10 md:h-14 relative z-10 drop-shadow-[0_0_20px_rgba(14,165,233,0.4)] group-hover:drop-shadow-[0_0_35px_rgba(14,165,233,0.75)] transition-all duration-500"
                 />
               </Link>

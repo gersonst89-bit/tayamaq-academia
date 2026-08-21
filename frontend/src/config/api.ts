@@ -11,7 +11,7 @@ export const BASE_URL = API_URL?.replace(/\/api\/?$/, '') || '';
 
 /**
  * Helper para construir URLs de la API
- * @example apiUrl('/auth/profile') // => 'https://misacademy.siteedufuture.xyz/api/auth/profile'
+ * @example apiUrl('/auth/profile') // => 'https://tayamaq.edu.pe/api/auth/profile'
  */
 export const apiUrl = (path: string) => {
   // Eliminar slash inicial si existe para evitar duplicados

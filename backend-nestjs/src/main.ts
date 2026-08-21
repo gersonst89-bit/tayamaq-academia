@@ -18,8 +18,11 @@ async function bootstrap() {
 
   app.enableCors({
     origin: [
-      'https://misacademyonline.com',
-      'https://www.misacademyonline.com',
+      // Dominio real de TAYAMAQ (confirmar si la nueva plataforma vive aquí
+      // mismo o en un subdominio, ej. campus.tayamaq.edu.pe).
+      'https://tayamaq.edu.pe',
+      'https://www.tayamaq.edu.pe',
+      'http://localhost:5173',
     ],
     credentials: true,
     methods: ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],

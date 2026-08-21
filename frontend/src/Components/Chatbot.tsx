@@ -8,7 +8,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<{ role: string; text: string }[]>([
     {
       role: 'bot',
-      text: '🏛️ *ASISTENTE VIRTUAL - MIS ACADEMY* 🎓\n\nBienvenido/a. Por favor selecciona una opción enviando el número:\n\n1️⃣ Menú Principal\n2️⃣ Quiénes Somos\n3️⃣ Líneas Académicas (Especialidades)\n4️⃣ Catálogo de Cursos\n5️⃣ Rutas de Aprendizaje\n6️⃣ Precios, Ofertas y Formas de Pago\n7️⃣ Certificados y Metodología',
+      text: '🏛️ *ASISTENTE VIRTUAL - TAYAMAQ ACADEMY* 🎓\n\nBienvenido/a. Por favor selecciona una opción enviando el número:\n\n1️⃣ Menú Principal\n2️⃣ Quiénes Somos\n3️⃣ Líneas Académicas (Especialidades)\n4️⃣ Catálogo de Cursos\n5️⃣ Rutas de Aprendizaje\n6️⃣ Precios, Ofertas y Formas de Pago\n7️⃣ Certificados y Metodología',
     },
   ]);
   const [input, setInput] = useState('');
@@ -274,7 +274,7 @@ export default function Chatbot() {
               <div className="flex items-center justify-center gap-2 mt-3 sm:mt-4 opacity-30">
                 <div className="h-px w-6 sm:w-8 bg-slate-500" />
                 <p className="text-[8px] sm:text-[9px] font-black uppercase tracking-[0.2em] sm:tracking-[0.3em] text-slate-500">
-                  MIS ACADEMY INTELLIGENCE
+                  TAYAMAQ ACADEMY INTELLIGENCE
                 </p>
                 <div className="h-px w-6 sm:w-8 bg-slate-500" />
               </div>

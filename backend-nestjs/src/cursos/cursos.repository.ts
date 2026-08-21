@@ -155,7 +155,7 @@ export class CursosRepository {
 
     if (!curso.descripcion_corta)
       curso.descripcion_corta =
-        'Inicia tu formación profesional en MIS Academy.';
+        'Inicia tu formación profesional en TAYAMAQ Academy.';
     if (!curso.descripcion_larga)
       curso.descripcion_larga =
         curso.descripcion_larga ||

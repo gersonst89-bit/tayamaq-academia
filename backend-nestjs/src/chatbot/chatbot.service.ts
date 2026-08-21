@@ -49,7 +49,7 @@ export class ChatbotService implements OnModuleInit {
     this.manager.addAnswer(
       'es',
       'saludo.hola',
-      `🏛️ *ASISTENTE VIRTUAL - MIS ACADEMY* 🎓
+      `🏛️ *ASISTENTE VIRTUAL - TAYAMAQ ACADEMY* 🎓
 
 Bienvenido/a. Por favor selecciona una opción enviando el número:
 
@@ -255,7 +255,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
       'informacion sobre la plataforma',
       'info.plataforma',
     );
-    this.manager.addDocument('es', 'que es mis academy', 'info.plataforma');
+    this.manager.addDocument('es', 'que es tayamaq academy', 'info.plataforma');
     this.manager.addDocument('es', 'cuentame sobre ustedes', 'info.plataforma');
     this.manager.addDocument('es', 'que hacen', 'info.plataforma');
     this.manager.addDocument(
@@ -269,7 +269,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
     this.manager.addAnswer(
       'es',
       'info.plataforma',
-      'MIS ACADEMY es una plataforma educativa 100% online, especializada en cursos y rutas de aprendizaje en tecnología, inteligencia artificial, negocios y educación. Ofrecemos contenido creado por expertos, con certificados válidos y acceso ilimitado. Nuestras 4 líneas: MIS TEACHER, MIS IA, MIS BUSINESS y MIS DEV están diseñadas para llevarte de cero a experto. ¿Sobre qué te gustaría saber más?',
+      'TAYAMAQ ACADEMY es una plataforma educativa 100% online, especializada en cursos y rutas de aprendizaje en tecnología, inteligencia artificial, negocios y educación. Ofrecemos contenido creado por expertos, con certificados válidos y acceso ilimitado. Nuestras 4 líneas: MIS TEACHER, MIS IA, MIS BUSINESS y MIS DEV están diseñadas para llevarte de cero a experto. ¿Sobre qué te gustaría saber más?',
     );
 
     // 9. Personalidad / Identidad
@@ -281,7 +281,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
     this.manager.addAnswer(
       'es',
       'bot.identidad',
-      'Soy el asistente virtual inteligente de MIS ACADEMY, creado específicamente para ayudarte a resolver tus dudas sobre nuestra plataforma académica. 🤖🎓',
+      'Soy el asistente virtual inteligente de TAYAMAQ ACADEMY, creado específicamente para ayudarte a resolver tus dudas sobre nuestra plataforma académica. 🤖🎓',
     );
 
     // 10. Recomendaciones
@@ -355,7 +355,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
     this.manager.addAnswer(
       'es',
       'info.contacto',
-      'Puedes contactarnos por los siguientes canales:\n📧 Email: contacto@misacademy.edu.pe\n📱 WhatsApp: +51 999 999 999\n🌐 Web: www.misacademy.edu.pe\n¡Estamos para servirte!',
+      'Puedes contactarnos por los siguientes canales:\n📧 Email: informes@tayamaq.edu.pe\n📱 WhatsApp: +51 939 573 584 / +51 977 812 696\n🌐 Web: www.tayamaq.edu.pe\n¡Estamos para servirte!',
     );
 
     // 14. Objeciones de Venta
@@ -396,7 +396,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
       const lowerMsg = message.toLowerCase().trim();
       let finalReply = '';
 
-      const MENU_PRINCIPAL = `🏛️ *ASISTENTE VIRTUAL - MIS ACADEMY* 🎓
+      const MENU_PRINCIPAL = `🏛️ *ASISTENTE VIRTUAL - TAYAMAQ ACADEMY* 🎓
 
 Bienvenido/a. Por favor selecciona una opción enviando el número:
 
@@ -412,7 +412,7 @@ Bienvenido/a. Por favor selecciona una opción enviando el número:
       if (lowerMsg === '1') {
         finalReply = MENU_PRINCIPAL;
       } else if (lowerMsg === '2') {
-        finalReply = `🌟 *Sobre MIS ACADEMY*\n\nSomos una plataforma educativa 100% online especializada en tecnología, IA y negocios. Nuestra misión es democratizar el conocimiento de alta calidad para profesionales de toda Latinoamérica.\n\nContamos con 4 líneas principales: MIS TEACHER, MIS IA, MIS BUSINESS y MIS DEV. ¡Estamos aquí para impulsar tu carrera! 🚀`;
+        finalReply = `🌟 *Sobre TAYAMAQ ACADEMY*\n\nSomos una plataforma educativa 100% online especializada en tecnología, IA y negocios. Nuestra misión es democratizar el conocimiento de alta calidad para profesionales de toda Latinoamérica.\n\nContamos con 4 líneas principales: MIS TEACHER, MIS IA, MIS BUSINESS y MIS DEV. ¡Estamos aquí para impulsar tu carrera! 🚀`;
       } else if (lowerMsg === '3') {
         const lineas = await this.lineaRepo.find();
         const lineList = lineas.map((l) => `🔹 *${l.nombre}*`).join('\n');

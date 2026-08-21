@@ -43,12 +43,16 @@ interface TipoPago {
   activo: boolean;
 }
 
+// TODO: Todos los datos de esta sección son placeholders heredados de MIS_ACADEMY
+// (número, titular, cuentas bancarias y QR son ficticios). Antes de producción,
+// reemplazar con los datos reales de pago de TAYAMAQ: número Yape/Plin real,
+// razón social/titular real, números de cuenta bancaria reales y los QR reales.
 const INFO_PAGOS: Record<string, any> = {
   "1": { // Yape
     color: "bg-purple-500",
     icon: <Smartphone className="text-purple-400" />,
     numero: "987 654 321",
-    titular: "MIS ACADEMY SOLUTIONS",
+    titular: "TAYAMAQ ACADEMY SOLUTIONS",
     instrucciones: "Escanea el código QR o envía el pago al número celular indicado.",
     qr: "/assets/qr-yape.png" 
   },
@@ -56,7 +60,7 @@ const INFO_PAGOS: Record<string, any> = {
     color: "bg-teal-500",
     icon: <Smartphone className="text-teal-400" />,
     numero: "987 654 321",
-    titular: "MIS ACADEMY SOLUTIONS",
+    titular: "TAYAMAQ ACADEMY SOLUTIONS",
     instrucciones: "Escanea el código QR o realiza el Plin al número celular indicado.",
     qr: "/assets/qr-plin.png"
   },
@@ -67,7 +71,7 @@ const INFO_PAGOS: Record<string, any> = {
       { nombre: "BCP", cuenta: "191-12345678-0-12", cci: "002-191-0012345678012-55" },
       { nombre: "BBVA", cuenta: "0011-0123-0100045678", cci: "011-123-000100045678-99" }
     ],
-    titular: "MIS ACADEMY SOLUTIONS S.A.C.",
+    titular: "TAYAMAQ ACADEMY SOLUTIONS S.A.C.",
     instrucciones: "Realiza la transferencia a cualquiera de nuestras cuentas bancarias."
   }
 };
@@ -623,7 +627,7 @@ export default function Pago() {
               </h3>
               <div className="text-sm text-white/50 space-y-4 mb-8 leading-relaxed max-h-[40vh] overflow-y-auto pr-2 custom-scrollbar">
                 <p>
-                  Al confirmar tu pago, aceptas las políticas establecidas por la plataforma MIS ACADEMY. Todos los pagos serán procesados de forma segura y verificada.
+                  Al confirmar tu pago, aceptas las políticas establecidas por la plataforma TAYAMAQ ACADEMY. Todos los pagos serán procesados de forma segura y verificada.
                 </p>
                 <p>
                   En caso de error en el pago o causas justificadas, el estudiante podrá solicitar un reembolso dentro de los primeros <strong className="text-white">7 días hábiles</strong> tras la confirmación del mismo. Pasado este plazo, no se aceptarán solicitudes de devolución.

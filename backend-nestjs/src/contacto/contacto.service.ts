@@ -81,7 +81,7 @@ export class ContactoService {
             </div>
           </div>
           <div style="background: rgba(255,255,255,0.02); border-top: 1px solid rgba(255,255,255,0.06); padding: 16px; text-align: center; font-size: 11px; color: #64748b;">
-            Este es un correo automático generado por la plataforma <strong>MIS Academy</strong>.
+            Este es un correo automático generado por la plataforma <strong>TAYAMAQ Academy</strong>.
           </div>
         </div>
       `,
@@ -89,7 +89,7 @@ export class ContactoService {
 
     try {
       await this.transporter.sendMail({
-        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'MIS Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
+        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'TAYAMAQ Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
         ...contactoMail,
       });
       this.logger.log(`Correo de contacto enviado a: ${contactoMail.to}`);
@@ -158,7 +158,7 @@ export class ContactoService {
             </div>
           </div>
           <div style="background: rgba(255,255,255,0.02); border-top: 1px solid rgba(255,255,255,0.06); padding: 16px; text-align: center; font-size: 11px; color: #64748b;">
-            Este es un correo automático generado por la plataforma <strong>MIS Academy</strong>.
+            Este es un correo automático generado por la plataforma <strong>TAYAMAQ Academy</strong>.
           </div>
         </div>
       `,
@@ -166,7 +166,7 @@ export class ContactoService {
 
     try {
       await this.transporter.sendMail({
-        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'MIS Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
+        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'TAYAMAQ Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
         ...reclamacionMail,
       });
       this.logger.log(`Correo de reclamación enviado a: ${reclamacionMail.to}`);

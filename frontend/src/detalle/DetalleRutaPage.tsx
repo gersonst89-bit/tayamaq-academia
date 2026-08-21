@@ -575,7 +575,7 @@ const DetalleRutaPage: React.FC = () => {
                 className="w-full rounded-[2.5rem] shadow-2xl border border-white/10 transform -rotate-2 hover:rotate-0 transition-transform duration-700"
               />
               <div className="absolute -bottom-6 right-2 md:-right-6 bg-white text-black px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest shadow-2xl">
-                Oficial MIS Academy
+                Oficial TAYAMAQ Academy
               </div>
             </div>
 

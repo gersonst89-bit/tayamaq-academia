@@ -91,17 +91,17 @@ export class AuthService {
 
     const verificationMail = {
       to: user.email,
-      subject: '✅ Verifica tu cuenta — MIS Academy',
+      subject: '✅ Verifica tu cuenta — TAYAMAQ Academy',
       html: `
         <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; border-radius: 12px; overflow: hidden;">
           <div style="background: linear-gradient(135deg, #0ea5e9, #6366f1); padding: 32px 24px; text-align: center;">
-            <h1 style="color: white; margin: 0; font-size: 24px;">🎓 MIS Academy</h1>
+            <h1 style="color: white; margin: 0; font-size: 24px;">🎓 TAYAMAQ Academy</h1>
             <p style="color: rgba(255,255,255,0.9); margin-top: 8px;">Plataforma de Cursos Online</p>
           </div>
           <div style="padding: 32px 24px;">
             <h2 style="color: #0f172a; margin-top: 0;">¡Hola ${user.nombre}! 👋</h2>
             <p style="color: #475569; font-size: 16px; line-height: 1.6;">
-              Gracias por registrarte en <strong>MIS Academy</strong>. Para activar tu cuenta y comenzar a aprender, haz clic en el siguiente botón:
+              Gracias por registrarte en <strong>TAYAMAQ Academy</strong>. Para activar tu cuenta y comenzar a aprender, haz clic en el siguiente botón:
             </p>
             <div style="text-align: center; margin: 32px 0;">
               <a href="${verifyUrl}" style="display: inline-block; background: linear-gradient(135deg, #0ea5e9, #6366f1); color: white; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 16px;">
@@ -115,7 +115,7 @@ export class AuthService {
             <p style="color: #94a3b8; font-size: 13px;">Este enlace expira en 24 horas.</p>
           </div>
           <div style="background: #f1f5f9; padding: 16px 24px; text-align: center; color: #94a3b8; font-size: 12px;">
-            © ${new Date().getFullYear()} MIS Academy — Todos los derechos reservados
+            © ${new Date().getFullYear()} TAYAMAQ Academy — Todos los derechos reservados
           </div>
         </div>
       `,
@@ -123,7 +123,7 @@ export class AuthService {
 
     try {
       await this.transporter.sendMail({
-        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'MIS Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
+        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'TAYAMAQ Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
         ...verificationMail,
       });
       this.logger.log(
@@ -232,11 +232,11 @@ export class AuthService {
 
       const resetMail = {
         to: user.email,
-        subject: '🔐 Restablecer contraseña — MIS Academy',
+        subject: '🔐 Restablecer contraseña — TAYAMAQ Academy',
         html: `
           <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; border-radius: 12px; overflow: hidden;">
             <div style="background: linear-gradient(135deg, #f59e0b, #ef4444); padding: 32px 24px; text-align: center;">
-              <h1 style="color: white; margin: 0; font-size: 24px;">🔐 MIS Academy</h1>
+              <h1 style="color: white; margin: 0; font-size: 24px;">🔐 TAYAMAQ Academy</h1>
               <p style="color: rgba(255,255,255,0.9); margin-top: 8px;">Restablecer contraseña</p>
             </div>
             <div style="padding: 32px 24px;">
@@ -255,7 +255,7 @@ export class AuthService {
               <p style="color: #94a3b8; font-size: 13px;">Este enlace expira en 2 horas.</p>
             </div>
             <div style="background: #f1f5f9; padding: 16px 24px; text-align: center; color: #94a3b8; font-size: 12px;">
-              © ${new Date().getFullYear()} MIS Academy — Todos los derechos reservados
+              © ${new Date().getFullYear()} TAYAMAQ Academy — Todos los derechos reservados
             </div>
           </div>
         `,
@@ -263,7 +263,7 @@ export class AuthService {
 
       try {
         await this.transporter.sendMail({
-          from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'MIS Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
+          from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'TAYAMAQ Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
           ...resetMail,
         });
         this.logger.log(`Email de reset enviado a: ${resetMail.to}`);
@@ -323,11 +323,11 @@ export class AuthService {
 
     const changePasswordMail = {
       to: user.email,
-      subject: '🔑 Cambio de contraseña — MIS Academy',
+      subject: '🔑 Cambio de contraseña — TAYAMAQ Academy',
       html: `
       <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; border-radius: 12px; overflow: hidden;">
         <div style="background: linear-gradient(135deg, #0ea5e9, #6366f1); padding: 32px 24px; text-align: center;">
-          <h1 style="color: white; margin: 0; font-size: 24px;">🔑 MIS Academy</h1>
+          <h1 style="color: white; margin: 0; font-size: 24px;">🔑 TAYAMAQ Academy</h1>
           <p style="color: rgba(255,255,255,0.9); margin-top: 8px;">Cambio de contraseña</p>
         </div>
         <div style="padding: 32px 24px;">
@@ -343,7 +343,7 @@ export class AuthService {
           <p style="color: #94a3b8; font-size: 13px;">Este enlace expira en 2 horas.</p>
         </div>
         <div style="background: #f1f5f9; padding: 16px 24px; text-align: center; color: #94a3b8; font-size: 12px;">
-          © ${new Date().getFullYear()} MIS Academy — Todos los derechos reservados
+          © ${new Date().getFullYear()} TAYAMAQ Academy — Todos los derechos reservados
         </div>
       </div>
     `,
@@ -351,7 +351,7 @@ export class AuthService {
 
     try {
       await this.transporter.sendMail({
-        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'MIS Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
+        from: `"${this.configService.get<string>('MAIL_FROM_NAME', 'TAYAMAQ Academy')}" <${this.configService.get<string>('MAIL_FROM_ADDRESS')}>`,
         ...changePasswordMail,
       });
 

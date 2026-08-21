@@ -642,7 +642,7 @@ export default function AdminLayout() {
                 {activeSection?.charAt(0).toUpperCase() + activeSection?.slice(1) || 'Dashboard'}
               </h1>
               <div className="flex items-center gap-2 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
-                <span className="text-sky-500">MIS Academy</span>
+                <span className="text-sky-500">TAYAMAQ Academy</span>
                 <span>/</span>
                 <span>{activeSection || 'Dashboard'}</span>
               </div>

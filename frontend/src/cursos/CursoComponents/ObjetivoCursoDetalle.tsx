@@ -27,7 +27,7 @@ const ObjetivoCursoDetalle: React.FC<ObjetivoCursoDetalleProps> = ({
   const itemsAMostrar = itemsValidos.length > 0 ? itemsValidos : [
     "Dominar las habilidades técnicas fundamentales del temario",
     "Desarrollar proyectos prácticos guiados paso a paso",
-    "Adquirir un certificado oficial de MIS Academy para tu currículum",
+    "Adquirir un certificado oficial de TAYAMAQ Academy para tu currículum",
     "Acceder a recursos adicionales y material exclusivo del instructor"
   ];
 

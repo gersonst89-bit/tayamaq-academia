@@ -34,7 +34,10 @@ import { HealthController } from './health.controller';
   imports: [
     ConfigModule.forRoot({
       isGlobal: true,
-      ignoreEnvFile: true,
+      // En MIS_ACADEMY esto era `true` porque su hosting inyecta las env vars
+      // directo al proceso. En local necesitamos leer el .env; en producción
+      // real (si el hosting también inyecta variables) puede volver a `true`.
+      ignoreEnvFile: process.env.NODE_ENV === 'production',
       cache: true,
     }),
 

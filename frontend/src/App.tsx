@@ -67,7 +67,7 @@ const LoadingScreen = () => (
     <div className="loading-screen__content">
       <img
         src={logo}
-        alt="Matt Innova Solution"
+        alt="TAYAMAQ Academy"
         className="loading-screen__logo"
       />
 

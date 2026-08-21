@@ -179,7 +179,7 @@ const LineasListPage = () => {
               Líneas Académicas
             </span>
             <br />
-            <span className="text-white/30">MIS Academy</span>
+            <span className="text-white/30">TAYAMAQ Academy</span>
           </motion.h1>
 
           <motion.p

@@ -32,7 +32,7 @@ export class EvaluacionesRepository implements OnApplicationBootstrap {
 
   async onApplicationBootstrap() {
     try {
-      const dbName = process.env.DB_DATABASE || 'siteadmin_mis_academy';
+      const dbName = process.env.DB_DATABASE || 'tayamaq_academy';
       const rows = await this.preguntaRepo.query(`
           SELECT COLUMN_NAME 
           FROM information_schema.columns 

@@ -112,11 +112,11 @@ export default function Preloader({ onFinish }: PreloaderProps) {
     <div className={`preloader ${hide ? 'preloader--hide' : ''}`}>
       <div className="preloader-content">
         <div className="logo">
-          <span className="logo-line logo-line--1" ref={line1Ref}>MATT</span>
-          <span className="logo-line logo-line--2" ref={line2Ref}>INNOVA</span>
-          <span className="logo-line logo-line--3" ref={line3Ref}>SOLUTION</span>
+          <span className="logo-line logo-line--1" ref={line1Ref}>ACADEMIA</span>
+          <span className="logo-line logo-line--2" ref={line2Ref}>TAYAMAQ</span>
+          <span className="logo-line logo-line--3" ref={line3Ref}>MAQUINARIA PESADA</span>
           <span className="logo-line logo-line--4" ref={line4Ref}>
-            SOLUCIONES TI QUE TRANSFORMAN
+            FORMANDO OPERADORES CERTIFICADOS
           </span>
         </div>
 

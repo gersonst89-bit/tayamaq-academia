@@ -10,7 +10,7 @@ export async function seedCursos(dataSource: DataSource): Promise<void> {
 
   // 0. Ensure we have an Admin
   let admin = await usuarioRepo.findOne({
-    where: { email: 'admin@misacademy.com' },
+    where: { email: 'admin@tayamaq.edu.pe' },
   });
   if (!admin) {
     const adminPassword = process.env.SEED_ADMIN_PASSWORD;
@@ -22,7 +22,7 @@ export async function seedCursos(dataSource: DataSource): Promise<void> {
       id_rol: 1, // Administrador
       nombre: 'Admin',
       apellido: 'Sistema',
-      email: 'admin@misacademy.com',
+      email: 'admin@tayamaq.edu.pe',
       password: hashedAdminPassword,
       estado: 'Activo',
       email_verificado: true,
@@ -37,7 +37,7 @@ export async function seedCursos(dataSource: DataSource): Promise<void> {
 
   // 1. Ensure we have a Docente
   let docente = await usuarioRepo.findOne({
-    where: { email: 'docente@misacademy.com' },
+    where: { email: 'docente@tayamaq.edu.pe' },
   });
   const docPassword = process.env.SEED_DOCENTE_PASSWORD;
   if (!docPassword && process.env.APP_ENV === 'production') {
@@ -49,7 +49,7 @@ export async function seedCursos(dataSource: DataSource): Promise<void> {
       id_rol: 2, // Docente
       nombre: 'Juan',
       apellido: 'Pérez',
-      email: 'docente@misacademy.com',
+      email: 'docente@tayamaq.edu.pe',
       password: hashedPassword,
       estado: 'Activo',
       email_verificado: true,

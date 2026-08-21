@@ -538,7 +538,7 @@ export function Certificados() {
                           {c.curso_nombre || '—'}
                         </p>
                         <span className="text-[9px] text-slate-400 font-bold uppercase tracking-widest mt-1">
-                          Programa MIS Academy
+                          Programa TAYAMAQ Academy
                         </span>
                       </div>
                     </td>

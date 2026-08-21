@@ -156,7 +156,7 @@ export class CertificacionesService {
     }
 
     const frontendUrl =
-      process.env.FRONTEND_URL || 'https://misacademyonline.com';
+      process.env.FRONTEND_URL || 'https://tayamaq.edu.pe';
 
     const url = `${frontendUrl}/consulta?codigo=${encodeURIComponent(
       certificado.codigo_certificado,

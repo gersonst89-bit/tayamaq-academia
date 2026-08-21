@@ -144,7 +144,7 @@ function LineaAcademicaPage() {
         });
 
         if (!selectedLinea) {
-          console.warn(`[MIS Academy] Línea no encontrada para el slug: "${slug}".`);
+          console.warn(`[TAYAMAQ Academy] Línea no encontrada para el slug: "${slug}".`);
           setLoading(false);
           return;
         }

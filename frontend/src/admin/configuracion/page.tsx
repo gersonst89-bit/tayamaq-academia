@@ -253,7 +253,7 @@ export const Configuracion = () => {
               Ayuda & Soporte
             </h3>
             <p className="text-[11px] md:text-xs text-gray-500 font-medium leading-relaxed">
-              Si tienes problemas, contacta con el soporte técnico de MIS Academy.
+              Si tienes problemas, contacta con el soporte técnico de TAYAMAQ Academy.
             </p>
           </div>
         </div>

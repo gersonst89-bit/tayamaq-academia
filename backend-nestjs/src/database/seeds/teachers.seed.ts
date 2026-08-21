@@ -19,7 +19,7 @@ export async function seedTeachers(dataSource: DataSource): Promise<void> {
     {
       nombre: 'Ana',
       apellido: 'García',
-      email: 'ana.frontend@misacademy.com',
+      email: 'ana.frontend@tayamaq.edu.pe',
       biografia:
         'Ingeniera de Software Senior con más de 10 años de experiencia en frameworks modernos como React, Angular y Vue. Apasionada por el código limpio y el rendimiento web.',
       imagen_perfil:
@@ -28,7 +28,7 @@ export async function seedTeachers(dataSource: DataSource): Promise<void> {
     {
       nombre: 'Carlos',
       apellido: 'Méndez',
-      email: 'carlos.ia@misacademy.com',
+      email: 'carlos.ia@tayamaq.edu.pe',
       biografia:
         'Especialista en Inteligencia Artificial y Machine Learning. Ha liderado proyectos de procesamiento de lenguaje natural y visión artificial en startups de Silicon Valley.',
       imagen_perfil:
@@ -37,7 +37,7 @@ export async function seedTeachers(dataSource: DataSource): Promise<void> {
     {
       nombre: 'Sofía',
       apellido: 'Torres',
-      email: 'sofia.design@misacademy.com',
+      email: 'sofia.design@tayamaq.edu.pe',
       biografia:
         'Diseñadora de Producto UI/UX con enfoque en accesibilidad y psicología del usuario. Experta en Figma y sistemas de diseño a gran escala.',
       imagen_perfil:
@@ -46,7 +46,7 @@ export async function seedTeachers(dataSource: DataSource): Promise<void> {
     {
       nombre: 'David',
       apellido: 'Rivera',
-      email: 'david.security@misacademy.com',
+      email: 'david.security@tayamaq.edu.pe',
       biografia:
         'Hacker Ético certificado. Dedicado a la consultoría de seguridad ofensiva y la formación de nuevos talentos en la protección de infraestructuras críticas.',
       imagen_perfil:
@@ -55,7 +55,7 @@ export async function seedTeachers(dataSource: DataSource): Promise<void> {
     {
       nombre: 'Elena',
       apellido: 'Rivas',
-      email: 'elena.marketing@misacademy.com',
+      email: 'elena.marketing@tayamaq.edu.pe',
       biografia:
         'Estratega de Crecimiento y Marketing Digital. Experta en SEO, Marca Personal y escalado de negocios digitales orientados a la tecnología.',
       imagen_perfil:

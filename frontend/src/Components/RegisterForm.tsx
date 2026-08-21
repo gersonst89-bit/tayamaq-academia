@@ -128,7 +128,7 @@ export default function RegisterForm() {
           variants={itemVariants}
           className="text-base md:text-lg text-gray-300 mb-10 max-w-2xl"
         >
-          Únete a <span className="font-semibold">MIS ACADEMY</span> y comienza tu viaje hacia el
+          Únete a <span className="font-semibold">TAYAMAQ ACADEMY</span> y comienza tu viaje hacia el
           éxito en el mundo de la tecnología.
         </motion.p>
 

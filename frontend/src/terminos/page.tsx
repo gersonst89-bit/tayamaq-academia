@@ -29,7 +29,7 @@ export default function Terminos() {
           </h1>
           <div className="h-1 w-20 bg-sky-500 rounded-full mx-auto mb-8" />
           <p className="text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
-            Bienvenido a <span className="text-sky-400 font-bold">MIS ACADEMY</span>. 
+            Bienvenido a <span className="text-sky-400 font-bold">TAYAMAQ ACADEMY</span>. 
             El uso de este sitio web implica la aceptación de los presentes términos. 
             Al navegar o utilizar nuestros servicios, declaras haber leído, comprendido y aceptado en su totalidad las disposiciones aquí establecidas.
           </p>
@@ -45,7 +45,7 @@ export default function Terminos() {
               <h2 className="text-2xl font-bold text-white group-hover:text-sky-400 transition-colors">Objetivo</h2>
             </div>
             <p className="leading-relaxed text-gray-400">
-              <span className="font-semibold text-gray-300">MIS ACADEMY</span> ofrece acceso a contenido educativo digital, 
+              <span className="font-semibold text-gray-300">TAYAMAQ ACADEMY</span> ofrece acceso a contenido educativo digital, 
               incluyendo cursos, guías, libros electrónicos y recursos especializados diseñados para el aprendizaje profesional. 
               Todo el material es entregado en formato digital y su acceso se realiza exclusivamente a través de la plataforma habilitada.
             </p>
@@ -61,7 +61,7 @@ export default function Terminos() {
             <p className="leading-relaxed text-gray-400">
               Los pagos se procesan a través de plataformas seguras autorizadas. 
               Una vez completada la transacción, el usuario recibirá acceso inmediato al contenido adquirido. 
-              <span className="font-semibold text-gray-300">MIS ACADEMY</span> no almacena información financiera sensible.
+              <span className="font-semibold text-gray-300">TAYAMAQ ACADEMY</span> no almacena información financiera sensible.
             </p>
           </section>
 
