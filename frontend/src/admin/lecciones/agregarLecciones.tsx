@@ -201,7 +201,7 @@ export const AddLeccionModal = ({
       titulo,
       descripcion: descripcion || "",
       url_video: urlVideo || "",
-      duracion: duracion ? parseInt(duracion) : 0,
+     duracion_minutos: duracion ? parseInt(duracion) : 0,
       estado,
       orden: orden ? parseInt(orden) : 1,
       id_modulo: Number(moduloSelected),

@@ -46,7 +46,7 @@ export class ContactoService {
       : new Date().toLocaleString('es-PE', { timeZone: 'America/Lima' });
 
     const contactoMail = {
-      to: 'informes@tayamaq.edu.pe',
+      to: 'contacto@tayamaq.edu.pe',
       subject: `📧 Nuevo Mensaje de Contacto — ${contacto.nombre} ${contacto.apellido}`,
       html: `
         <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #0b0f19; border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); overflow: hidden; color: #f8fafc;">

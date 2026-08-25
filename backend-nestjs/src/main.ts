@@ -18,8 +18,6 @@ async function bootstrap() {
 
   app.enableCors({
     origin: [
-      // Dominio real de TAYAMAQ (confirmar si la nueva plataforma vive aquí
-      // mismo o en un subdominio, ej. campus.tayamaq.edu.pe).
       'https://tayamaq.edu.pe',
       'https://www.tayamaq.edu.pe',
       'http://localhost:5173',
@@ -36,6 +34,7 @@ async function bootstrap() {
   });
 
   app.setGlobalPrefix('api');
+
   app.use(cookieParser());
 
   app.useGlobalPipes(
@@ -43,11 +42,14 @@ async function bootstrap() {
       whitelist: true,
       forbidNonWhitelisted: true,
       transform: true,
-      transformOptions: { enableImplicitConversion: true },
+      transformOptions: {
+        enableImplicitConversion: true,
+      },
     }),
   );
 
   const port = Number(process.env.PORT || 3000);
+
   await app.listen(port, '0.0.0.0');
 }
 
@@ -61,7 +63,9 @@ function writeStartupError(error: unknown) {
 
   const message = `
 ===== STARTUP ERROR ${new Date().toISOString()} =====
+
 ${detail}
+
 ===============================================
 
 `;

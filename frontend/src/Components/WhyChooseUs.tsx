@@ -7,8 +7,8 @@ import { motion, useInView } from 'framer-motion';
 // --- Datos ---
 const statsData = [
   {
-    target: 8,
-    label: 'Cursos especializados',
+    target: 3,
+    label: 'Líneas especializadas',
     suffix: '',
     icon: FiActivity,
     color: 'text-green-400',

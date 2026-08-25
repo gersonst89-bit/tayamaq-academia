@@ -215,10 +215,9 @@ export function Certificados() {
   ): CertificacionPlus[] =>
     raw.map((c) => {
       const ce = c as any;
-
       const usuarioNombre = ce.usuario
-        ? `${ce.usuario.nombre} ${ce.usuario.apellido || ''}`.trim()
-        : null;
+        ? `${ce.usuario.nombre ?? ''} ${ce.usuario.apellido ?? ''}`.trim().replace(/\s+/g, ' ')
+        : ce.nombre_estudiante?.trim() || null;
 
       const usuarioDni = ce.usuario?.dni || null;
 
@@ -235,12 +234,16 @@ export function Certificados() {
 
         return {
           ...c,
-          curso_nombre: cursoNombre ?? cursoRelacionado?.nombre ?? '—',
+          curso_nombre: cursoNombre ?? cursoRelacionado?.nombre ?? ce.nombre_curso ?? '—',
+
           usuario_nombre:
             (usuarioNombre ??
-              `${usuarioRelacionado?.nombre ?? ''} ${usuarioRelacionado?.apellido ?? ''}`.trim()) ||
+              `${usuarioRelacionado?.nombre ?? ''} ${usuarioRelacionado?.apellido ?? ''}`
+                .trim()
+                .replace(/\s+/g, ' ')) ||
             '—',
-          usuario_dni: usuarioDni ?? usuarioRelacionado?.dni ?? '—',
+
+          usuario_dni: usuarioDni ?? usuarioRelacionado?.dni ?? ce.dni_estudiante ?? '—',
         };
       }
 

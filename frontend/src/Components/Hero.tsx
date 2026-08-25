@@ -70,7 +70,7 @@ function Hero() {
 
             <h1 className="text-[clamp(3.5rem,16vw,10rem)] font-black tracking-tighter leading-[0.85]">
               <span className="shimmer-text inline-block">
-                ACADEMY
+                ACADEMIA
               </span>
             </h1>
 

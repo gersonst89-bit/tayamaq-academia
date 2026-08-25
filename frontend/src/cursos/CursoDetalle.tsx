@@ -253,7 +253,7 @@ const CursoDetalle: React.FC = () => {
         accent={accent}
       />
 
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 px-6 lg:px-12 py-12 relative z-10">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 px-6 lg:px-12 pt-4 pb-12 relative z-10">
         <div className="lg:col-span-8 flex flex-col gap-12">
           <ObjetivoCursoDetalle
             aprendizajes={curso.lo_que_aprenderas ? curso.lo_que_aprenderas.split(",") : []}

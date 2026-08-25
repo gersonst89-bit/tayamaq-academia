@@ -7,7 +7,7 @@ import { AuthController } from './auth.controller';
 import { AuthService } from './auth.service';
 import { AuthRepository } from './auth.repository';
 import { JwtStrategy } from '../common/strategies/jwt.strategy';
-import { GithubStrategy } from '../common/strategies/github.strategy';
+//import { GithubStrategy } from '../common/strategies/github.strategy';
 import { Usuario } from '../entities/usuario.entity';
 import { TokenUsuario } from '../entities/token-usuario.entity';
 import { AuthenticationLog } from '../entities/authentication-log.entity';
@@ -35,7 +35,7 @@ import { Rol } from '../entities/rol.entity';
     }),
   ],
   controllers: [AuthController],
-  providers: [AuthService, AuthRepository, JwtStrategy, GithubStrategy],
+  providers: [AuthService, AuthRepository, JwtStrategy],
   exports: [AuthService, AuthRepository, JwtModule, PassportModule],
 })
 export class AuthModule {}
