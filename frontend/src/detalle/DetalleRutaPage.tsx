@@ -519,14 +519,8 @@ const DetalleRutaPage: React.FC = () => {
                     loading="lazy"
                     className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#03070c] via-transparent to-transparent" />
 
-                  {/* Module badge */}
-                  <div
-                    className={`absolute top-6 left-6 px-4 py-1.5 ${accent.badgeBg} border backdrop-blur-xl rounded-full text-[9px] font-black ${accent.text} uppercase tracking-widest`}
-                  >
-                    Módulo {p.n < 10 ? `0${p.n}` : p.n}
-                  </div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#03070c] via-transparent to-transparent" />
                 </div>
 
                 {/* Content */}
